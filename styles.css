@@ -1,0 +1,57 @@
+body{
+  background: linear-gradient(600deg,cadetblue, cornflowerblue);
+  color : cornsilk;
+}
+input{
+  margin-bottom: 12px;
+}
+p,ul,{
+  color: white;
+}
+header{
+  width: 100%;
+  
+}
+#h{
+  border-bottom: solid 1px #004164;
+}
+textarea{
+  font-family: Helvetica;
+}
+#derrick{
+  float: left;
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+}
+#ceo{
+  clear: right;
+}
+#banner{
+  height: 100px;
+  width: 10%;
+  border-radius: 60px 60px 40px 40px;
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  
+  
+}
+.about,.services,.directions{
+background: linear-gradient(to left,#00416A)
+}
+h3{
+ font-style: underlined;
+}
+
+legend{
+  color: cornsilk;
+  font-weight:bold;
+}
+fieldset{
+  border-radius: 20px;
+}
+footer{
+  text-align: center;
+  font-style: italic;
+}
